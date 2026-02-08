@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KU Club Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="p-4 md:p-8">
+    <div id="app" class="max-w-7xl mx-auto">
+      <nav
+        class="glass rounded-3xl p-4 mb-12 flex flex-wrap justify-between items-center px-10 shadow-2xl"
+      >
+        <div
+          class="flex items-center space-x-3 cursor-pointer group"
+          onclick="showView('home')"
+        >
+          <div
+            class="bg-blue-600 p-2.5 rounded-xl group-hover:rotate-12 transition-transform"
+          >
+            <i class="fas fa-graduation-cap text-white text-xl"></i>
+          </div>
+          <div>
+            <span
+              class="text-2xl font-black tracking-tighter block leading-none"
+              >KU CLUBS</span
+            >
+            <span
+              class="text-[10px] uppercase tracking-[0.2em] text-blue-400 font-bold"
+              >University Portal</span
+            >
+          </div>
+        </div>
+        <div class="flex items-center space-x-6">
+          <div class="hidden sm:block w-80">
+            <div class="relative">
+              <input
+                id="club-search-input"
+                type="search"
+                placeholder="Search clubs, types, disciplines..."
+                class="w-full rounded-full px-4 py-2 bg-slate-900/60 border border-white/5 text-sm outline-none"
+              />
+              <button
+                id="club-search-clear"
+                class="absolute right-1 top-1/2 -translate-y-1/2 text-slate-400 px-3 py-1 rounded-full hover:bg-white/5 hidden"
+              >
+                <i class="fas fa-times"></i>
+              </button>
+            </div>
+          </div>
+          <div class="flex space-x-8 items-center" id="nav-items"></div>
+        </div>
+      </nav>
+
+      <main id="main-content">
+        <div class="flex flex-col items-center justify-center py-32 space-y-4">
+          <div
+            class="w-12 h-12 border-4 border-blue-500/20 border-t-blue-500 rounded-full animate-spin"
+          ></div>
+          <p class="text-slate-400 font-medium animate-pulse">
+            Connecting to campus...
+          </p>
+        </div>
+      </main>
+    </div>
+
+    <!-- Add Club Modal container (injected by JS when needed) -->
+    <div id="add-club-modal-placeholder"></div>
+
+    <!-- Gemini Chatbot UI -->
+    <button class="chatbot-toggle" id="chatbot-toggle" aria-label="Open Chat">
+      <i class="fas fa-comments"></i>
+    </button>
+
+    <div
+      class="chatbot-widget hidden"
+      id="chatbot-widget"
+      role="dialog"
+      aria-label="Gemini chat"
+    >
+      <div class="chatbot-header">
+        <div class="chatbot-title"><i class="fas fa-robot"></i> Gemini</div>
+        <button class="chatbot-close" id="chatbot-close">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="chatbot-messages" id="chatbot-messages">
+        <div class="chatbot-message bot">
+          <div class="chatbot-message-content">
+            Hi! I'm Gemini — ask me anything (dummy responses).
+          </div>
+        </div>
+      </div>
+      <div class="chatbot-input-area">
+        <input
+          id="chatbot-input"
+          class="chatbot-input"
+          placeholder="Type a message..."
+        />
+        <button id="chatbot-send" class="chatbot-send" aria-label="Send">
+          Send
+        </button>
+      </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@google/generative-ai@0.3.1/dist/index.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Robotics Competition 2026",
+    "club": "Robotics Club",
+    "date": "March 15-17, 2026",
+    "time": "9:00 AM - 5:00 PM",
+    "icon": "fa-robot",
+    "description": "Join us for the annual robotics competition where teams design, build, and compete with autonomous robots. Test your engineering skills and compete against other universities for the championship title."
+  },
+  {
+    "title": "Circuit Design Workshop",
+    "club": "Electrical Engineering Society",
+    "date": "March 22, 2026",
+    "time": "2:00 PM - 4:00 PM",
+    "icon": "fa-microchip",
+    "description": "Learn circuit design fundamentals in this hands-on workshop. We'll cover breadboard basics, component selection, and simulation tools. Perfect for beginners and intermediate learners."
+  },
+  {
+    "title": "Hackathon 2026",
+    "club": "Computer Science Club",
+    "date": "April 5-7, 2026",
+    "time": "12:00 PM - 12:00 PM",
+    "icon": "fa-code",
+    "description": "A 48-hour coding marathon where teams build innovative software solutions. Food, prizes, and mentorship provided. Open to all skill levels. Register teams of 2-4 members."
+  },
+  {
+    "title": "Aerospace Symposium",
+    "club": "Aerospace Engineering Club",
+    "date": "April 12, 2026",
+    "time": "10:00 AM - 3:00 PM",
+    "icon": "fa-rocket",
+    "description": "An industry symposium featuring keynote speakers from NASA, SpaceX, and Boeing. Explore career opportunities in aerospace engineering and learn about the latest advances in flight technology."
+  },
+  {
+    "title": "CAD Design Challenge",
+    "club": "Mechanical Engineering Society",
+    "date": "April 19, 2026",
+    "time": "1:00 PM - 5:00 PM",
+    "icon": "fa-cube",
+    "description": "Compete in teams to design the most efficient mechanical component using CAD software. Judged on innovation, functionality, and manufacturability. Winner receives recognition and prizes."
+  }
+]
